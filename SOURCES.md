@@ -13,6 +13,7 @@ Track and review all upstream repositories integrated into Myelin.
 | **Building** | `spec-kit` | https://github.com/github/spec-kit.git | 4-stage Spec-Driven Development (`Specify` -> `Plan` -> `Tasks` -> `Implement`) |
 | **Building** | `superpowers` | https://github.com/obra/superpowers.git | Brainstorming, TDD, systematic debugging, review reception & worktrees |
 | **Building** | `rust-anything` | https://github.com/erkamyaman/rust-anything.git | Incremental Rust porting with baseline behavior-parity verification |
+| **Building** | `anneal` | https://github.com/google/anneal.git | Formal Rust MIR/Lean verification, body-last specs & pre-ship boundary audit |
 | **Frontend Design** | `ai-design-skills` | https://github.com/elayadesign/ai-design-skills.git | Design Brief -> Visual System -> intentional UI craft |
 | **Frontend Design** | `stitch-skills` | https://github.com/google-labs-code/stitch-skills.git | `DESIGN.md` single source of truth & Stitch MCP bridge |
 | **Frontend Design** | `anatomy` | https://github.com/wheresryan22/anatomy.git | Interactive isometric SVG/WebGL machine illustrations |

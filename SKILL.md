@@ -40,7 +40,7 @@ Off only on **"stop myelin"** / **"normal mode"** (confirm in one line).
 
 ## 3. Conditional Modules (Load On-Demand)
 - **Building a new feature, greenfield app, Rust port, or ambiguous request -> load `building/SKILL.md`:**
-  Runs `superpowers.md` (look-before-asking, TDD, systematic debugging, worktrees), `spec-kit` 4-stage SDD (Specify -> Plan -> Tasks -> Implement), and `rust-anything` incremental Rust porting.
+  Runs `superpowers.md` (look-before-asking, TDD, systematic debugging, worktrees), `spec-kit` 4-stage SDD, `rust-anything` incremental Rust porting, and `anneal` formal Rust verification & boundary audit.
 - **Building UI, web pages, isometric illustrations, or 3D cutaways -> load `frontend-design/SKILL.md`:**
   Runs `ai-design-skills` + `stitch-skills` (`DESIGN.md` / Stitch MCP) + `SlopMonster` UI Anti-Slop, plus `anatomy.md` (isometric machines) and `cutaway.md` (Three.js 3D disassembly) on request.
 - **Writing, editing, or debugging code -> load `cybersecurity/SKILL.md`:**
@@ -69,7 +69,7 @@ Off only on **"stop myelin"** / **"normal mode"** (confirm in one line).
 | `/caveman [lite\|full\|ultra\|wenyan-*]` | `token-optimisation/caveman.md` |
 | `/ponytail-review` / `/ponytail-audit` / `/ponytail-debt` | `token-optimisation/ponytail.md` |
 | `/investigate-first` / `/surgical-patch` / `/safe-refactor` | `token-optimisation/ponytail.md` |
-| `/spec` / `/build` / `/rust-anything` / greenfield | `building/SKILL.md` |
+| `/spec` / `/build` / `/rust-anything` / `/anneal` | `building/SKILL.md` |
 | `/design` / `/ui` / `/anatomy` / `/cutaway` | `frontend-design/SKILL.md` (`anatomy.md`, `cutaway.md`) |
 | Coding / debugging / `/security` / `/threat-model` | `cybersecurity/SKILL.md` |
 | External skill / MCP intake | `./bin/skill-scan <dir>` (`cybersecurity/skillspector.md`) |
