@@ -14,6 +14,8 @@ Track and review all upstream repositories integrated into Myelin.
 | **Building** | `rust-anything` | https://github.com/erkamyaman/rust-anything.git | Incremental Rust porting with baseline behavior-parity verification |
 | **Frontend Design** | `ai-design-skills` | https://github.com/elayadesign/ai-design-skills.git | Design Brief -> Visual System -> intentional UI craft |
 | **Frontend Design** | `stitch-skills` | https://github.com/google-labs-code/stitch-skills.git | `DESIGN.md` single source of truth & Stitch MCP bridge |
+| **Frontend Design** | `anatomy` | https://github.com/wheresryan22/anatomy.git | Interactive isometric SVG/WebGL machine illustrations |
+| **Frontend Design** | `cutaway` | https://github.com/Nyxera0x/cutaway.git | Three.js 3D self-disassembling objects from reference images |
 | **Cybersecurity** | `SkillSpector` | https://github.com/NVIDIA/SkillSpector.git | Pure-Rust `bin/skill-scan` external skill & MCP intake scanner |
 | **Cybersecurity** | `strix` | https://github.com/usestrix/strix.git | White-box audit, dual-target, multi-tenant IDOR/BOLA, OWASP Top 10:2025 |
 | **Cybersecurity** | `grim-prompter` | https://github.com/jmanico/grim-prompter.git | Evidence-traced threat modeling (`file:line` trust boundaries & controls) |

@@ -41,8 +41,8 @@ Off only on **"stop myelin"** / **"normal mode"** (confirm in one line).
 ## 3. Conditional Modules (Load On-Demand)
 - **Building a new feature, greenfield app, Rust port, or ambiguous request -> load `building/SKILL.md`:**
   Runs `spec-kit` 4-stage Spec-Driven Development (Specify -> Plan -> Tasks -> Implement) and `rust-anything` incremental Rust porting with behavior-parity verification.
-- **Building UI, web pages, dashboards, or visual components -> load `frontend-design/SKILL.md`:**
-  Runs `ai-design-skills` (Design Brief + Visual System) + `stitch-skills` (`DESIGN.md` / Stitch MCP) paired with `SlopMonster` UI Anti-Slop and `ponytail` native-first CSS/HTML.
+- **Building UI, web pages, isometric illustrations, or 3D cutaways -> load `frontend-design/SKILL.md`:**
+  Runs `ai-design-skills` + `stitch-skills` (`DESIGN.md` / Stitch MCP) + `SlopMonster` UI Anti-Slop, plus `anatomy.md` (isometric machines) and `cutaway.md` (Three.js 3D disassembly) on request.
 - **Writing, editing, or debugging code -> load `cybersecurity/SKILL.md`:**
   Runs `grim-prompter` trust-boundary checks, `strix` OWASP Top 10:2025 / API1 BOLA checks, and `A10` fail-closed error checks *before* reporting done — catching bugs and vulnerabilities before user testing.
 - **Loading or combining external skills / MCPs -> run `./bin/skill-scan <dir>` (`cybersecurity/skillspector.md`):**
@@ -70,7 +70,7 @@ Off only on **"stop myelin"** / **"normal mode"** (confirm in one line).
 | `/ponytail-review` / `/ponytail-audit` / `/ponytail-debt` | `token-optimisation/ponytail.md` |
 | `/investigate-first` / `/surgical-patch` / `/safe-refactor` | `token-optimisation/ponytail.md` |
 | `/spec` / `/build` / `/rust-anything` / greenfield | `building/SKILL.md` |
-| `/design` / `/ui` / frontend / web page | `frontend-design/SKILL.md` |
+| `/design` / `/ui` / `/anatomy` / `/cutaway` | `frontend-design/SKILL.md` (`anatomy.md`, `cutaway.md`) |
 | Coding / debugging / `/security` / `/threat-model` | `cybersecurity/SKILL.md` |
 | External skill / MCP intake | `./bin/skill-scan <dir>` (`cybersecurity/skillspector.md`) |
 | Substantial build / multi-agent | `harness-execution/SKILL.md` |
