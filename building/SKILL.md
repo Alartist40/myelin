@@ -1,14 +1,18 @@
 ---
 name: building
 description: >
-  Spec-Driven Development (spec-kit) and incremental Rust porting/building
-  (rust-anything). Auto-activates when building new features, greenfield apps,
-  porting to Rust, or handling ambiguous implementation requests.
+  Spec-Driven Development (spec-kit), workflow discipline (superpowers:
+  brainstorming, TDD, systematic debugging, review reception, worktrees), and
+  incremental Rust porting (rust-anything). Auto-activates when building new
+  features, greenfield apps, porting to Rust, or handling ambiguous requests.
 ---
 
 # Building & Rust Engineering
 
 **Trigger:** Activate when starting a new build, greenfield project, Rust port, or ambiguous feature request. Skip for small, unambiguous bug fixes (`surgical-patch`).
+
+## Workflow Discipline (`superpowers.md`)
+Look before asking (read codebase first) -> clarify approaches -> **Red-Green-Refactor** for non-trivial logic/bugs -> technical review reception (zero performative agreement) -> verify full tests before finishing a branch (never delete uncommitted files).
 
 ## 4-Stage Build Flow (`spec-kit.md`)
 1. **Specify:** Lock what the user wants built, who uses it, explicit `In-Scope` / `Out-of-Scope` boundaries, and testable acceptance criteria *before* writing code.

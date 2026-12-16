@@ -40,7 +40,7 @@ Off only on **"stop myelin"** / **"normal mode"** (confirm in one line).
 
 ## 3. Conditional Modules (Load On-Demand)
 - **Building a new feature, greenfield app, Rust port, or ambiguous request -> load `building/SKILL.md`:**
-  Runs `spec-kit` 4-stage Spec-Driven Development (Specify -> Plan -> Tasks -> Implement) and `rust-anything` incremental Rust porting with behavior-parity verification.
+  Runs `superpowers.md` (look-before-asking, TDD, systematic debugging, worktrees), `spec-kit` 4-stage SDD (Specify -> Plan -> Tasks -> Implement), and `rust-anything` incremental Rust porting.
 - **Building UI, web pages, isometric illustrations, or 3D cutaways -> load `frontend-design/SKILL.md`:**
   Runs `ai-design-skills` + `stitch-skills` (`DESIGN.md` / Stitch MCP) + `SlopMonster` UI Anti-Slop, plus `anatomy.md` (isometric machines) and `cutaway.md` (Three.js 3D disassembly) on request.
 - **Writing, editing, or debugging code -> load `cybersecurity/SKILL.md`:**
@@ -53,7 +53,7 @@ Off only on **"stop myelin"** / **"normal mode"** (confirm in one line).
 ## 4. Binding Conflict Resolutions
 | Tension | Resolution |
 |---|---|
-| `spec-kit` (specify upfront) vs `ponytail` (don't stall) | Clarify *what* to build upfront on greenfield/ambiguous tasks (`spec-kit`); once locked, build the *smallest* thing that satisfies the spec (`ponytail`). |
+| `spec-kit` / `superpowers` vs `ponytail` | Clarify *what* to build upfront (`spec-kit`/`superpowers`); build the *smallest* thing that satisfies it (`ponytail`). TDD applies to non-trivial logic/bugs, not trivial one-liners. |
 | `ai-design-skills` (visual craft) vs `ponytail` (minimal code) | Use native HTML/CSS and minimal dependencies for rich design; never bloat with unnecessary UI libraries. |
 | `ponytail` minimal code vs `cybersecurity` | Never simplify away validation, authz, error handling, or secrets safety. |
 | `caveman` brevity vs `SlopMonster` | Both cut fluff; persisted surfaces (code/docs/PRs/UI) use crisp `SlopMonster`-free prose and intentional design. |

@@ -11,6 +11,7 @@ Track and review all upstream repositories integrated into Myelin.
 | **Response Optimiser** | `i-have-adhd` | https://github.com/ayghri/i-have-adhd.git | Action-first output, numbered steps, 5-item cap, zero preamble/recap |
 | **Response Optimiser** | `SlopMonster` | https://github.com/ItsssssJack/SlopMonster.git | Anti-AI-slop rules for both prose and UI/web design |
 | **Building** | `spec-kit` | https://github.com/github/spec-kit.git | 4-stage Spec-Driven Development (`Specify` -> `Plan` -> `Tasks` -> `Implement`) |
+| **Building** | `superpowers` | https://github.com/obra/superpowers.git | Brainstorming, TDD, systematic debugging, review reception & worktrees |
 | **Building** | `rust-anything` | https://github.com/erkamyaman/rust-anything.git | Incremental Rust porting with baseline behavior-parity verification |
 | **Frontend Design** | `ai-design-skills` | https://github.com/elayadesign/ai-design-skills.git | Design Brief -> Visual System -> intentional UI craft |
 | **Frontend Design** | `stitch-skills` | https://github.com/google-labs-code/stitch-skills.git | `DESIGN.md` single source of truth & Stitch MCP bridge |
